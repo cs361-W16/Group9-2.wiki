@@ -1,2 +1,3 @@
 The aesthetic that we will be hoping to implement will be Western Gothic. This aesthetic uses dark colors and ornate symbols reminiscent of the late Victorian period. This card back will give you a good idea of what kind of tone and colors we are hoping to achieve. ![Card Back](http://payload106.cargocollective.com/1/1/41188/4423622/cardback.jpg)
+
 The game should look like it's being played in some swamp town in upper Louisiana in the late 19th century. Feel free to use wood board as a background and feel free to use ornate, cursive-styled calligraphy as inspiration for the font choice.

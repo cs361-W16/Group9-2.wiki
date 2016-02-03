@@ -30,7 +30,7 @@ Paul:
 
 Touku: 
 
-**Did you comment on someones's pull request**
+**Did you comment on someone's pull request**
 
 Dylan W.:
 

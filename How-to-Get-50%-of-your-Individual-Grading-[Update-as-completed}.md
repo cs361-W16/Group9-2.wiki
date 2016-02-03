@@ -4,7 +4,7 @@ Dylan W.: yes
 
 Dylan D.: 
 
-Paul:
+Paul: yes
 
 Touku: yes
 
@@ -22,11 +22,11 @@ Touku:
 
 **Have you been assigned an issue?**
 
-Dylan W.:
+Dylan W.: yes
 
 Dylan D.: 
 
-Paul:
+Paul: yes
 
 Touku: 
 

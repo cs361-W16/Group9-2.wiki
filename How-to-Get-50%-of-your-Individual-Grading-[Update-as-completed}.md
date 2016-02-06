@@ -15,7 +15,7 @@ Dylan W.:
 
 Dylan D.: 
 
-Paul:
+Paul: Yes
 
 Touku: 
 
@@ -36,6 +36,6 @@ Dylan W.:
 
 Dylan D.: 
 
-Paul:
+Paul: Yes
 
 Touku: 

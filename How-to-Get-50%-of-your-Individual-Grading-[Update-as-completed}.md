@@ -17,18 +17,18 @@ Dylan D.:
 
 Paul: Yes
 
-Touku: 
+Touku: Yes
 
 
 **Have you been assigned an issue?**
 
 Dylan W.: yes
 
-Dylan D.: 
+Dylan D.: Yes
 
 Paul: yes
 
-Touku: 
+Touku: Yes
 
 **Did you comment on someone's pull request**
 
@@ -38,4 +38,4 @@ Dylan D.:
 
 Paul: Yes
 
-Touku: 
+Touku: Yes

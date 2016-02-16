@@ -10,4 +10,4 @@ Conversation:
 -The game logic (such as remove and move) should work for both decks. 
 
 
-Confirmation: This is to be filled in by your group. *(****************
+Confirmation:  The user story will be considered completed when the user is able to pick between the two versions of the game by picking which deck they want to play with.  Both implementations should be working, with the English version having Ace as the highest value (same rule set as before).  The Spanish version will have Kings as the highest value with Aces being the lowest.

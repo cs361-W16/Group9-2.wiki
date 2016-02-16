@@ -1,7 +1,7 @@
-Card: As a User, I want to be able to choose which deck to play with, so that I feel the game is worth paying for. 
+**Card:** As a User, I want to be able to choose which deck to play with, so that I feel the game is worth paying for. 
 
 
-Conversation: 
+**Conversation:** 
 -The user should have the chance to choose which deck they want to play with at the beginning of the game. 
 -The US deck option should have the deck as currently exists 
 -The Spanish deck option should support a standard Spanish Deck 
@@ -10,4 +10,4 @@ Conversation:
 -The game logic (such as remove and move) should work for both decks. 
 
 
-Confirmation:  The user story will be considered completed when the user is able to pick between the two versions of the game by picking which deck they want to play with.  Both implementations should be working, with the English version having Ace as the highest value (same rule set as before).  The Spanish version will have Kings as the highest value with Aces being the lowest.
+**Confirmation:**  The user story will be considered completed when the user is able to pick between the two versions of the game by picking which deck they want to play with.  Both implementations should be working, with the English version having Ace as the highest value (same rule set as before).  The Spanish version will have Kings as the highest value with Aces being the lowest.
